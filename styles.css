@@ -1,0 +1,33 @@
+body {
+    font-family: 'Nunito', sans-serif;
+}
+
+/* Custom scrollbar for a cleaner look */
+::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+}
+
+::-webkit-scrollbar-track {
+    background: transparent; 
+}
+
+::-webkit-scrollbar-thumb {
+    background: #cbd5e1; 
+    border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: #94a3b8; 
+}
+
+/* Custom drop shadow for cards and search bar */
+.card-shadow {
+    box-shadow: 0px 1px 3px 0px rgba(0, 0, 0, 0.25);
+}
+
+/* Custom border for cards - inside position, 2px, #e5e7eb */
+.card-border {
+    border: 2px solid #e5e7eb;
+    box-sizing: border-box;
+}
